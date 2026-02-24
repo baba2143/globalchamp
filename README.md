@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Circle Chart - Global K-pop Streaming Chart
 
-## Getting Started
+Circle Chart（써클차트）のストリーミングチャート表示アプリケーション。
+元のVanilla JS実装をNext.js 15でピクセルパーフェクトに再現。
 
-First, run the development server:
+## 🎯 Features
 
+- ✅ Next.js 15 (App Router) + TypeScript + Tailwind CSS
+- ✅ 6色グラデーションサイドバー（CSS Modules）
+- ✅ 50色アルバムアートグラデーション（循環ロジック）
+- ✅ レスポンシブデザイン（900px, 640px ブレークポイント）
+- ✅ 静的データで50曲表示
+- 🔜 Vercel Postgres + Drizzle ORM（Phase 2）
+- 🔜 NextAuth.js認証（Phase 2）
+- 🔜 Spotify/YouTube API連携（Phase 3）
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18.x 以上
+- npm または yarn
+
+### Installation
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Development
+```bash
+npm run dev
+# Open http://localhost:3000
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Environment Variables
+```bash
+cp .env.example .env.local
+# Edit .env.local with your credentials
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📂 Project Structure
+```
+circle-chart/
+├── app/              # Next.js App Router
+├── components/       # React components
+│   ├── layout/      # Sidebar, TopBar, Footer
+│   └── chart/       # Chart components
+├── lib/             # Utilities and constants
+├── types/           # TypeScript definitions
+└── styles/          # CSS Modules
+```
 
-## Learn More
+## 🎨 Design System
 
-To learn more about Next.js, take a look at the following resources:
+- **Sidebar**: 6色グラデーション (#0d1117 → #e74c3c)
+- **Album Art**: 50色ペア循環（135度対角線）
+- **Typography**: Noto Sans KR + Roboto
+- **Colors**: Tailwind custom colors
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠 Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Frontend**: Next.js 15, React 19, TypeScript
+- **Styling**: Tailwind CSS 4, CSS Modules
+- **Icons**: lucide-react
+- **Future**: Vercel Postgres, Drizzle ORM, NextAuth.js
 
-## Deploy on Vercel
+## 📝 License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+ISC
