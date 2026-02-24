@@ -1,0 +1,22 @@
+/**
+ * Sidebar 6-Color Gradient
+ * Critical: Exact color values and percentages from original design
+ * Must maintain pixel-perfect visual accuracy
+ */
+
+.sidebarGradient {
+  background: linear-gradient(
+    180deg,
+    #0d1117 0%,
+    #1a2744 30%,
+    #1e3a6e 55%,
+    #8b1a1a 75%,
+    #c0392b 90%,
+    #e74c3c 100%
+  );
+}
+
+/**
+ * Note: Other hover effects are handled via Tailwind utilities
+ * to match original style.css transitions (0.2s, 0.15s)
+ */
